@@ -20,6 +20,6 @@ I'm adding my data projects to this profile. Check the repositories tab for:
 
 ## 📫 Connect with me
 - LinkedIn: [kanishka-sharma](https://www.linkedin.com/in/kanishka-sharma-00aa15289)
-- Email: your_email@example.com
+- Email: skanishka641@gmail.com
 
 *Always learning, always curious about what the data says.*
